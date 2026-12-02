@@ -1,16 +1,13 @@
-import { fixupConfigRules } from "@eslint/compat";
-import { FlatCompat } from "@eslint/eslintrc";
 import tidioRulesPlugin from "@tidio/eslint-plugin-rules";
 import eslintPluginPrettierRecommended from "eslint-plugin-prettier/recommended";
 import { coreRules } from "./basic.js";
 import reactHooksPlugin from "eslint-plugin-react-hooks";
-
-const compat = new FlatCompat({
-  baseDirectory: import.meta.dirname,
-});
+import airbnbBase from "./airbnb/base.js";
+import airbnbReact from "./airbnb/react.js";
 
 const react = [
-  ...fixupConfigRules(compat.extends("airbnb")),
+  airbnbBase,
+  airbnbReact,
   ...coreRules,
   reactHooksPlugin.configs.flat["recommended-latest"],
   {
