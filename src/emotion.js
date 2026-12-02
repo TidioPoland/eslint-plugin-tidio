@@ -1,3 +1,4 @@
+import { fixupPluginRules } from "@eslint/compat";
 import { createRequire } from "node:module";
 
 const require = createRequire(import.meta.url);
@@ -6,7 +7,7 @@ const emotionPlugin = require("@emotion/eslint-plugin");
 const emotion = [
   {
     plugins: {
-      "@emotion": emotionPlugin,
+      "@emotion": fixupPluginRules(emotionPlugin),
     },
     rules: {
       "@emotion/jsx-import": 0,

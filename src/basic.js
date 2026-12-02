@@ -1,3 +1,4 @@
+import { fixupConfigRules } from "@eslint/compat";
 import { FlatCompat } from "@eslint/eslintrc";
 import tsESLint from "typescript-eslint";
 import eslintPluginPrettierRecommended from "eslint-plugin-prettier/recommended";
@@ -126,7 +127,7 @@ export const coreRules = [
 ];
 
 const basic = [
-  ...compat.extends("airbnb-base"),
+  ...fixupConfigRules(compat.extends("airbnb-base")),
   ...coreRules,
   eslintPluginPrettierRecommended,
 ];
