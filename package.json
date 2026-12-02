@@ -11,7 +11,6 @@
   ],
   "type": "module",
   "license": "MIT",
-  "private": false,
   "engines": {
     "node": ">=22.0.0"
   },
@@ -52,5 +51,6 @@
   "bugs": {
     "url": "https://github.com/TidioLtd/eslint-plugin-tidio/issues"
   },
-  "homepage": "https://github.com/TidioLtd/eslint-plugin-tidio#readme"
+  "homepage": "https://github.com/TidioLtd/eslint-plugin-tidio#readme",
+  "packageManager": "yarn@4.19.0"
 }
