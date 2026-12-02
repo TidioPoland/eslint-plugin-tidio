@@ -419,12 +419,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@tidio/eslint-plugin-rules@npm:^3.9.0":
-  version: 3.9.0
-  resolution: "@tidio/eslint-plugin-rules@npm:3.9.0"
+"@tidio/eslint-plugin-rules@npm:^3.10.1":
+  version: 3.10.1
+  resolution: "@tidio/eslint-plugin-rules@npm:3.10.1"
   dependencies:
     requireindex: "npm:~1.2.0"
-  checksum: 10c0/1c821ce2281b22fdd7211216e33cb898fadc0fcc559016f123caab7f6b1a86d28814eaf57167c53283a16c91c16cff6915b43f886556f69d2453ea7f062454e5
+  peerDependencies:
+    eslint: ">=8.40.0"
+  checksum: 10c0/7037953151a5f3cc9b7ea2cb991b8aae2f74cab4c556f528ca390d4223a5c58de6e8b0998a85f74a4e714909bb95b034641e8a1a23533dcf510d28033d272d8f
   languageName: node
   linkType: hard
 
@@ -435,7 +437,7 @@ __metadata:
     "@emotion/eslint-plugin": "npm:^11.12.0"
     "@eslint-community/eslint-plugin-eslint-comments": "npm:^4.7.1"
     "@eslint/eslintrc": "npm:^3.0.0"
-    "@tidio/eslint-plugin-rules": "npm:^3.9.0"
+    "@tidio/eslint-plugin-rules": "npm:^3.10.1"
     eslint: "npm:^9.39.4"
     eslint-config-airbnb: "npm:^19.0.4"
     eslint-config-airbnb-base: "npm:^15.0.0"
