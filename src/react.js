@@ -1,3 +1,4 @@
+import { fixupConfigRules } from "@eslint/compat";
 import { FlatCompat } from "@eslint/eslintrc";
 import tidioRulesPlugin from "@tidio/eslint-plugin-rules";
 import eslintPluginPrettierRecommended from "eslint-plugin-prettier/recommended";
@@ -9,7 +10,7 @@ const compat = new FlatCompat({
 });
 
 const react = [
-  ...compat.extends("airbnb"),
+  ...fixupConfigRules(compat.extends("airbnb")),
   ...coreRules,
   reactHooksPlugin.configs.flat["recommended-latest"],
   {
