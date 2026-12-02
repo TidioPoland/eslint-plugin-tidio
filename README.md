@@ -37,7 +37,7 @@ All plugin dependencies are bundled — no additional ESLint plugins need to be 
 ...tidio.configs.basic
 ```
 
-Extends [airbnb-base](https://www.npmjs.com/package/eslint-config-airbnb-base) and TypeScript ESLint recommended rules. Includes import, prettier, and eslint-comments plugins along with custom Tidio rules. Suitable for any kind of repo (Node.js, non-React repos, etc).
+Ships a frozen copy of [airbnb-base](https://www.npmjs.com/package/eslint-config-airbnb-base) 15.0.0 rules (`src/airbnb/base.js`) and TypeScript ESLint recommended rules. Includes import, prettier, and eslint-comments plugins along with custom Tidio rules. Suitable for any kind of repo (Node.js, non-React repos, etc).
 
 **This config is interchangeable with `react` — do not use both at the same time.**
 
@@ -47,7 +47,7 @@ Extends [airbnb-base](https://www.npmjs.com/package/eslint-config-airbnb-base) a
 ...tidio.configs.react
 ```
 
-A superset of `basic` with additional React-only rules. Extends [airbnb](https://www.npmjs.com/package/eslint-config-airbnb) (instead of airbnb-base) and includes React Hooks rules with React Compiler support and JSX-a11y plugins. Suitable for repos that use React.
+A superset of `basic` with additional React-only rules. Adds a frozen copy of the [airbnb](https://www.npmjs.com/package/eslint-config-airbnb) 19.0.4 React rules (`src/airbnb/react.js`) and includes React Hooks rules with React Compiler support and JSX-a11y plugins. Suitable for repos that use React.
 
 **This config is interchangeable with `basic` — do not use both at the same time.**
 
