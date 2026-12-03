@@ -15,8 +15,16 @@
     "node": ">=22.0.0"
   },
   "main": "index.js",
+  "files": [
+    "index.js",
+    "src"
+  ],
   "exports": {
     ".": "./index.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "test:update": "node --test --test-update-snapshots"
   },
   "dependencies": {
     "@emotion/eslint-plugin": "^11.12.0",
@@ -43,12 +51,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/TidioLtd/eslint-plugin-tidio.git"
+    "url": "git+https://github.com/TidioPoland/eslint-plugin-tidio.git"
   },
   "author": "Jarosław Salwa <jaroslaw@tidio.net>",
   "bugs": {
-    "url": "https://github.com/TidioLtd/eslint-plugin-tidio/issues"
+    "url": "https://github.com/TidioPoland/eslint-plugin-tidio/issues"
   },
-  "homepage": "https://github.com/TidioLtd/eslint-plugin-tidio#readme",
+  "homepage": "https://github.com/TidioPoland/eslint-plugin-tidio#readme",
   "packageManager": "yarn@4.19.0"
 }

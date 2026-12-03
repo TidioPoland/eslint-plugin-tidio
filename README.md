@@ -99,6 +99,10 @@ Overrides for Storybook `stories` files.
 
 Testing Library rules scoped to test files.
 
+## Testing
+
+`yarn test` resolves every config for each file type and compares the result with `tests/configs.test.js.snapshot`. After an intended rule or dependency change, run `yarn test:update` and review the snapshot diff.
+
 ## Migration from v6.x
 
 v7.0.0 is a breaking change. Key differences:
